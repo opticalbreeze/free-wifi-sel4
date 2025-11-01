@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<!-- saved from url=(0122)http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90 -->
+<html lang="ja"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+ 
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+ <title>院内フリーWi-Fi中継器作成 - PukiWiki</title>
+
+ <link rel="SHORTCUT ICON" href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90">
+ <link rel="stylesheet" type="text/css" href="./院内フリーWi-Fi中継器作成 - PukiWiki_files/pukiwiki.css">
+ <link rel="alternate" type="application/rss+xml" title="RSS" href="http://192.168.1.12:53400/?cmd=rss"> <script type="text/javascript" src="./院内フリーWi-Fi中継器作成 - PukiWiki_files/main.js.ダウンロード" defer=""></script>
+ <script type="text/javascript" src="./院内フリーWi-Fi中継器作成 - PukiWiki_files/search2.js.ダウンロード" defer=""></script>
+
+</head>
+<body>
+<div id="pukiwiki-site-properties" style="display:none;">
+<input type="hidden" class="site-props" value="{&quot;is_utf8&quot;:true,&quot;json_enabled&quot;:true,&quot;show_passage&quot;:true,&quot;base_uri_pathname&quot;:&quot;/&quot;,&quot;base_uri_absolute&quot;:&quot;http://example.com/&quot;}">
+<input type="hidden" class="plugin-name" value="read">
+<input type="hidden" class="page-name" value="院内フリーWi-Fi中継器作成">
+<input type="hidden" class="page-in-edit" value="false">
+<input type="hidden" class="ticketlink-def" value="[]">
+
+
+
+<input type="hidden" class="topicpath-links" value="[]">
+</div><div id="header">
+ <a href="http://192.168.1.12:53400/"><img id="logo" src="./院内フリーWi-Fi中継器作成 - PukiWiki_files/pukiwiki.png" width="80" height="80" alt="[PukiWiki]" title="[PukiWiki]"></a>
+
+ <h1 class="title"><a href="http://192.168.1.12:53400/?plugin=related&amp;page=%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90" title="Backlinks">院内フリーWi-Fi中継器作成</a> </h1>
+
+    <a href="http://example.com/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90"><span class="small">http://example.com/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90</span></a>
+ 
+</div>
+
+<div id="navigator">
+ [ <a href="http://192.168.1.12:53400/">トップ</a> ] &nbsp;
+
+ [
+ 	<a href="http://192.168.1.12:53400/?cmd=edit&amp;page=%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90">編集</a> |
+			<a href="http://192.168.1.12:53400/?cmd=freeze&amp;page=%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90">凍結</a> |
+	  <a href="http://192.168.1.12:53400/?cmd=diff&amp;page=%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90">差分</a> 	| <a href="http://192.168.1.12:53400/?cmd=backup&amp;page=%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90">履歴</a>  	| <a href="http://192.168.1.12:53400/?plugin=attach&amp;pcmd=upload&amp;page=%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90">添付</a>  | <a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90">リロード</a> ] &nbsp;
+
+ [
+ 	<a href="http://192.168.1.12:53400/?plugin=newpage&amp;refer=%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90">新規</a> |
+    <a href="http://192.168.1.12:53400/?cmd=list">一覧</a>  | <a href="http://192.168.1.12:53400/?cmd=search">検索</a> | <a href="http://192.168.1.12:53400/?RecentChanges">最終更新</a> | <a href="http://192.168.1.12:53400/?Help">ヘルプ</a>   ]
+</div>
+
+<hr class="full_hr">
+<div id="contents">
+ <div id="body">
+<h2 id="content_1_0">院内フリーWi-Fi中継器作成<a class="anchor_super" id="ga6b2115" href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#ga6b2115" title="ga6b2115" style="user-select:none;">†</a></h2>
+<p>　<span style="font-size:10px;display:inline-block;line-height:130%;text-indent:0">最終更新日: 2025-05-20 (火) 09:56:30</span></p>
+
+<div class="jumpmenu"><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#navigator">↑</a></div><h3 id="content_1_1">関連ページ<a class="anchor_super" id="fb7db1c9" href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#fb7db1c9" title="fb7db1c9" style="user-select:none;">†</a></h3>
+<ul class="list1 list-indent1"><li><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90%28%E4%BB%95%E6%A7%98%E6%A4%9C%E8%A8%8E%29" class="link_page_passage" data-mtime="2025-05-07T02:36:20+00:00" title="院内フリーWi-Fi中継器作成(仕様検討) (14d)">院内フリーWi-Fi中継器作成(仕様検討)</a></li></ul>
+
+<div class="jumpmenu"><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#navigator">↑</a></div><h3 id="content_1_2">目次<a class="anchor_super" id="s6f57439" href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#s6f57439" title="s6f57439" style="user-select:none;">†</a></h3>
+<div class="contents">
+<a id="contents_1"></a>
+<ul class="list1 list-indent1"><li><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#ga6b2115">院内フリーWi-Fi中継器作成</a>
+<ul class="list2 list-indent1"><li><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#fb7db1c9">関連ページ</a></li>
+<li><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#s6f57439">目次</a></li>
+<li><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#oa02e598">検証中</a></li>
+<li><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#j8f240c4">Raspberry Pi 4B にLubuntuをインストールする</a></li>
+<li><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#m53e36dd">Lubuntuインストール後の設定</a>
+<ul class="list3 list-indent1"><li><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#aab9df5d">firefoxのインストール</a></li>
+<li><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#b4acddc4">ChromiumブラウザとWebドライバーのインストール</a></li>
+<li><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#o7168dd1">日本語入力</a></li></ul></li>
+<li><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#z9ab075d">python3開発環境</a>
+<ul class="list3 list-indent1"><li><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#e31009f3">仮想化(venv)と使用するパッケージの導入</a></li>
+<li><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#gb54d4db">lubuntuにデフォルトでtkinterが入ってない件の対応</a></li></ul></li>
+<li><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#qa1e9426">DHCPサーバーとNAT設定</a></li>
+<li><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#i05571fa">ファイルの配置</a></li>
+<li><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#r10563e2">自動起動の設定</a></li>
+<li><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#a990bbb4">Raspberry pi 4B 設定</a>
+<ul class="list3 list-indent1"><li><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#ad5e0bfd">ブートローダーの更新</a></li>
+<li><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#uec7d37d">Lubuntuでraspi-configを使用できるようにする</a></li>
+<li><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#p3c2d1c9">RAMディスク化</a></li>
+<li><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#v60cc6d3">ピンアサイン</a></li>
+<li><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#j02f9884">電源ON/OFFボタン</a></li></ul></li></ul></li></ul>
+</div>
+
+
+<div class="jumpmenu"><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#navigator">↑</a></div><h3 id="content_1_3">検証中<a class="anchor_super" id="oa02e598" href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#oa02e598" title="oa02e598" style="user-select:none;">†</a></h3>
+<p>Raspberry PiでSDカードにインストールしたUbuntuをHDDにクローンして移行する<br class="spacer">
+<a href="https://www.ritaiz.com/articles/cloning-and-migrating-ubuntu-installed-on-an-sd-card-for-raspberry-pi-to-hard-drive" rel="nofollow">https://www.ritaiz.com/articles/cloning-and-migrating-ubuntu-installed-on-an-sd-card-for-raspberry-pi-to-hard-drive</a></p>
+
+<div class="jumpmenu"><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#navigator">↑</a></div><h3 id="content_1_4">Raspberry Pi 4B にLubuntuをインストールする<a class="anchor_super" id="j8f240c4" href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#j8f240c4" title="j8f240c4" style="user-select:none;">†</a></h3>
+<ul class="list1 list-indent1"><li>Raspberry pi imager で Other general-purpose OS &gt; Ubuntu &gt; Ubuntu Desktop XX.XX.X LTS(64-bit) を選択</li>
+<li>MicroSDカードに書き込む</li>
+<li>Raspberry Piを起動</li>
+<li>起動したら、以下のコマンドでLubuntuのGUIをインストールする:
+<pre>sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get install lubuntu-desktop</pre></li>
+<li>ログアウト後、GUIをLubuntuに切り替えてログインすると、次回起動以降はLubuntuデスクトップが起動します</li></ul>
+
+<div class="jumpmenu"><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#navigator">↑</a></div><h3 id="content_1_5">Lubuntuインストール後の設定<a class="anchor_super" id="m53e36dd" href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#m53e36dd" title="m53e36dd" style="user-select:none;">†</a></h3>
+
+<div class="jumpmenu"><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#navigator">↑</a></div><h4 id="content_1_6">firefoxのインストール<a class="anchor_super" id="aab9df5d" href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#aab9df5d" title="aab9df5d" style="user-select:none;">†</a></h4>
+<ul class="list1 list-indent1"><li>確認用ブラウザとしてfirefoxをインストールする:<br class="spacer">
+(ChromeやChromiumをインストールしてしまうとselenum実行時にハングするので)
+<pre>sudo apt-get install firefox</pre></li></ul>
+
+<div class="jumpmenu"><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#navigator">↑</a></div><h4 id="content_1_7">ChromiumブラウザとWebドライバーのインストール<a class="anchor_super" id="b4acddc4" href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#b4acddc4" title="b4acddc4" style="user-select:none;">†</a></h4>
+<p>selenium4のWebドライバー自動更新機能はRaspberry Piでは使用できません<a id="notetext_1" href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#notefoot_1" class="note_super" title="ARM系CPU用のバイナリが提供されていないため">*1</a><br class="spacer">
+Webドライバーとブラウザは、別途更新する必要があります。</p>
+<ul class="list1 list-indent1"><li>Webドライバーをインストールする:
+<pre>sudo apt-get -y install chromium-chromedriver</pre></li>
+<li>WebドライバーとChromiumブラウザのバージョンを一致させる:
+<pre>sudo apt-get -y dist-upgrade chromium-browser</pre></li>
+<li>Webドライバーのパスを確認:
+<pre>which chromedriver</pre></li></ul>
+
+<div class="jumpmenu"><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#navigator">↑</a></div><h4 id="content_1_8">日本語入力<a class="anchor_super" id="o7168dd1" href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#o7168dd1" title="o7168dd1" style="user-select:none;">†</a></h4>
+<ul class="list1 list-indent1"><li>mozcをインストール:
+<pre>sudo apt install fcitx-mozc</pre></li>
+<li>ログアウトし、再度ログインする</li></ul>
+
+<div class="jumpmenu"><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#navigator">↑</a></div><h3 id="content_1_9">python3開発環境<a class="anchor_super" id="z9ab075d" href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#z9ab075d" title="z9ab075d" style="user-select:none;">†</a></h3>
+
+<div class="jumpmenu"><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#navigator">↑</a></div><h4 id="content_1_10">仮想化(venv)と使用するパッケージの導入<a class="anchor_super" id="e31009f3" href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#e31009f3" title="e31009f3" style="user-select:none;">†</a></h4>
+<p>※以下、ユーザーフォルダ(/home/ユーザー名)内に仮想環境用フォルダ py_prj を用意する場合</p>
+<ul class="list1 list-indent1"><li>venvのインストール:
+<pre>sudo apt install python3-venv</pre></li>
+<li>フォルダの作成:
+<pre>cd ~
+mkdir py_prj</pre></li>
+<li>仮想環境の作成:
+<pre>python3 -m venv ./py_prj</pre></li>
+<li>仮想環境のアクティベート:
+<pre>cd ~/py_prj
+source ./bin/activate</pre></li></ul>
+<p>※以下のように、行の先頭に(仮想環境名)が入っていればOK。この状態でpip3でパッケージを導入する:</p>
+<pre>tester@vbox-lubuntu:~/py_prj$ source ./bin/activate
+(py_prj) tester@vbox-lubuntu:~/py_prj$ </pre>
+<ul class="list1 list-indent1"><li>使用するパッケージの導入<a id="notetext_2" href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#notefoot_2" class="note_super" title="仮想環境をアクティベートした状態で実行すること">*2</a>
+<pre>pip3 install selenium
+pip3 install requests</pre></li></ul>
+
+<div class="jumpmenu"><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#navigator">↑</a></div><h4 id="content_1_11">lubuntuにデフォルトでtkinterが入ってない件の対応<a class="anchor_super" id="gb54d4db" href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#gb54d4db" title="gb54d4db" style="user-select:none;">†</a></h4>
+<ul class="list1 list-indent1"><li>tkinterのインストール:
+<pre>sudo apt-get install tk-dev
+sudo apt-get install python3-tk</pre></li>
+<li>バージョン確認:
+<pre>python3 -m tkinter</pre></li></ul>
+
+<div class="jumpmenu"><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#navigator">↑</a></div><h3 id="content_1_12">DHCPサーバーとNAT設定<a class="anchor_super" id="qa1e9426" href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#qa1e9426" title="qa1e9426" style="user-select:none;">†</a></h3>
+<pre>_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/
+_/
+_/  DHCPサーバーとNATを構築する手順
+_/
+_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/_/ 
+
+
+------------------------------------------------- 
+▼ パッケージのインストール
+-------------------------------------------------
+sudo apt-get install isc-dhcp-server
+sudo apt install iptables-persistent
+sudo apt install ufw
+
+
+-------------------------------------------------
+▼ 有線LANとWi-Fiデバイスの
+   デバイス名とMACアドレスを取得する
+   [ 有線LAN ] 
+   [ Wi-Fi   ] 
+
+   ※以降、各デバイス名は
+     有線LANは"enx1ds"、Wi-Fiは"wlx0us"とします
+-------------------------------------------------
+ip a
+
+
+-------------------------------------------------
+▼ ネットワーク設定ファイルを作成
+-------------------------------------------------
+sudo nano /etc/netplan/99-guest2nat.yaml
+
+
++-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+| 99-guest2nat.yaml
++-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+
+#デバイス名とMACアドレスを実機のものに書き換えること
+network:
+  version: 2
+  renderer: NetworkManager
+  ethernets:
+    enxc8a362bedfae:
+      match:
+         macaddress: c8:a3:62:be:df:ae
+      set-name: enx1ds
+      networkmanager:
+        name: "有線接続@enx1ds"
+      dhcp4: false
+      dhcp6: false
+      addresses: [192.168.206.100/24]
+      routes:
+       - to: default
+         via: 192.168.206.100
+         metric: 700
+      nameservers:
+        addresses: [8.8.8.8, 8.8.4.4]
+  wifis:
+    wlxa047d7206960:
+      match:
+         macaddress: a0:47:d7:20:69:60
+      set-name: wlx0us
+      networkmanager:
+        name: "INT_guest2@wlx0us"
+      dhcp4: true
+      dhcp6: false
+      access-points:
+        INT_guest2:
+          auth:
+            key-management: none
+
+
+-------------------------------------------------
+▼ ネットワーク設定ファイルを適用
+-------------------------------------------------
+sudo chmod 600 /etc/netplan/99-guest2nat.yaml
+sudo netplan apply
+
+
+-------------------------------------------------
+▼ DHCPサーバー設定(1/2)
+-------------------------------------------------
+sudo nano /etc/default/isc-dhcp-server
+
+
++-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+|  isc-dhcp-server
++-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+
+# 4行目 : コメント解除
+DHCPDv4_CONF=/etc/dhcp/dhcpd.conf
+
+# 17行目 : リスンするインターフェースを指定
+INTERFACESv4="enx1ds"
+
+
+-------------------------------------------------
+▼ DHCPサーバー設定(2/2)
+-------------------------------------------------
+sudo nano /etc/dhcp/dhcpd.conf
+
+
++-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+|  dhcpd.conf
++-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+
+# 最終行に以下追記
+# ネットワークアドレスとサブネットマスク指定
+subnet 192.168.206.0 netmask 255.255.255.0 {
+    # デフォルトゲートウェイ指定
+    option routers 192.168.206.100;
+    # サブネットマスク指定
+    option subnet-mask 255.255.255.0;
+    # DNSサーバー設定
+    option domain-name-servers 8.8.8.8, 8.8.4.4;
+    # 貸し出す IP アドレスの範囲指定
+    range dynamic-bootp 192.168.206.101 192.168.206.200;
+}
+
+
+-------------------------------------------------
+▼ DHCPサーバーを再起動
+-------------------------------------------------
+systemctl restart isc-dhcp-server
+
+
+-------------------------------------------------
+▼ IPフォワーディングを許可(1/2)
+-------------------------------------------------
+sudo nano /etc/default/ufw
+
+
++-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+|  ufw
++-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+
+# 19行目 : 変更
+DEFAULT_FORWARD_POLICY="ACCEPT"
+
+
+-------------------------------------------------
+▼ IPフォワーディングを許可(2/2)
+-------------------------------------------------
+sudo nano /etc/sysctl.conf
+
+
++-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+|  sysctl.conf
++-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+
+# 28行目 : コメント解除
+net.ipv4.ip_forward=1
+
+
+-------------------------------------------------
+▼ ファイアウォール設定
+   (NATの内側でのSSH, HTTPを許可)
+-------------------------------------------------
+sudo sysctl -p
+sudo ufw allow ssh
+sudo ufw allow http
+sudo ufw enable
+sudo ufw default deny
+sudo ufw reload
+
+
+-------------------------------------------------
+▼ NAT設定
+-------------------------------------------------
+sudo iptables -t nat -A POSTROUTING -s 192.168.206.0/24 -o wlx0us -j MASQUERADE
+sudo netfilter-persistent save
+sudo netfilter-persistent reload</pre>
+
+<div class="jumpmenu"><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#navigator">↑</a></div><h3 id="content_1_13">ファイルの配置<a class="anchor_super" id="i05571fa" href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#i05571fa" title="i05571fa" style="user-select:none;">†</a></h3>
+
+<div class="jumpmenu"><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#navigator">↑</a></div><h3 id="content_1_14">自動起動の設定<a class="anchor_super" id="r10563e2" href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#r10563e2" title="r10563e2" style="user-select:none;">†</a></h3>
+<p>スタート &gt; 設定 &gt; LXQt設定 &gt; セッション &gt; 自動起動 &gt;「追加」で以下のコマンドを追加</p>
+<pre>名称: Guest2-Repeater
+コマンド: /home/tester/guest2-rep.sh
+「システムトレイの起動を待つ」にチェック</pre>
+
+<div class="jumpmenu"><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#navigator">↑</a></div><h3 id="content_1_15">Raspberry pi 4B 設定<a class="anchor_super" id="a990bbb4" href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#a990bbb4" title="a990bbb4" style="user-select:none;">†</a></h3>
+
+<div class="jumpmenu"><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#navigator">↑</a></div><h4 id="content_1_16">ブートローダーの更新<a class="anchor_super" id="ad5e0bfd" href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#ad5e0bfd" title="ad5e0bfd" style="user-select:none;">†</a></h4>
+<ul class="list1 list-indent1"><li>rpi-eeprom を使ってブートローダーをアップデートする:
+<pre>sudo apt install rpi-eeprom
+sudo rpi-eeprom-update</pre>
+BOOTLOADER: up to date となっている場合は最新のためアップデートしなくてOK<br class="spacer">
+BOOTLOADER: update availableとなっている場合は以下を実行:
+<pre>sudo rpi-eeprom-update -a</pre>
+再起動後、再度 sudo rpi-eeprom-update を実行してBOOTLOADER: up to date となっていることを確認してください</li></ul>
+
+<div class="jumpmenu"><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#navigator">↑</a></div><h4 id="content_1_17">Lubuntuでraspi-configを使用できるようにする<a class="anchor_super" id="uec7d37d" href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#uec7d37d" title="uec7d37d" style="user-select:none;">†</a></h4>
+<ul class="list1 list-indent1"><li>raspi-configのインストール:
+<pre>sudo apt install raspi-config</pre></li></ul>
+
+<div class="jumpmenu"><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#navigator">↑</a></div><h4 id="content_1_18">RAMディスク化<a class="anchor_super" id="p3c2d1c9" href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#p3c2d1c9" title="p3c2d1c9" style="user-select:none;">†</a></h4>
+<ul class="list1 list-indent1"><li>次回起動からRAMディスク起動を有効にする:
+<pre>sudo raspi-config nonint enable_overlayfs</pre></li></ul>
+<ul class="list1 list-indent1"><li>無効にする場合は:
+<pre>sudo raspi-config nonint disable_overlayfs</pre></li></ul>
+<ul class="list1 list-indent1"><li>変更に再起動する:
+<pre>sudo systemctl reboot</pre></li></ul>
+<ul class="list1 list-indent1"><li>現状を知りたいとき:
+<pre>sudo raspi-config nonint get_overlay_now &amp;&amp; echo "enabled" || echo "disabled"</pre></li></ul>
+
+<div class="jumpmenu"><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#navigator">↑</a></div><h4 id="content_1_19">ピンアサイン<a class="anchor_super" id="v60cc6d3" href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#v60cc6d3" title="v60cc6d3" style="user-select:none;">†</a></h4>
+<div class="img_margin" style="text-align:left"><a href="http://192.168.1.12:53400/?plugin=attach&amp;refer=%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90&amp;openfile=RaspberryPi4B_pin1.png" title="RaspberryPi4B_pin1.png"><img src="./院内フリーWi-Fi中継器作成 - PukiWiki_files/RaspberryPi4B_pin1.png" alt="RaspberryPi4B_pin1.png" title="RaspberryPi4B_pin1.png" width="600" height="211"></a></div>
+
+<div class="img_margin" style="text-align:left"><a href="http://192.168.1.12:53400/?plugin=attach&amp;refer=%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90&amp;openfile=RaspberryPi4B_pin2.png" title="RaspberryPi4B_pin2.png"><img src="./院内フリーWi-Fi中継器作成 - PukiWiki_files/RaspberryPi4B_pin2.png" alt="RaspberryPi4B_pin2.png" title="RaspberryPi4B_pin2.png" width="1000" height="574"></a></div>
+
+
+<div class="jumpmenu"><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#navigator">↑</a></div><h4 id="content_1_20">電源ON/OFFボタン<a class="anchor_super" id="j02f9884" href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#j02f9884" title="j02f9884" style="user-select:none;">†</a></h4>
+<ul class="list1 list-indent1"><li>GPIO3とGNDにタクトスイッチを接続する</li>
+<li>/boot/firmware/config.txtを開く:
+<pre>sudo nano /boot/firmware/config.txt</pre></li>
+<li>設定を追加
+<pre>dtoverlay=gpio-shutdown,debounce=2000</pre></li></ul>
+<hr class="full_hr">
+<p><a href="http://192.168.1.12:53400/" class="link_page_passage" data-mtime="2025-05-07T01:08:24+00:00" title="FrontPage (14d)">FrontPage</a></p>
+</div>
+ <div id="menubar"><h5>最新の20件</h5>
+<div><strong>2025-05-20</strong>
+<ul class="recent_list">
+ <li>院内フリーWi-Fi中継器作成</li>
+</ul>
+<strong>2025-05-07</strong>
+<ul class="recent_list">
+ <li><a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90%28%E4%BB%95%E6%A7%98%E6%A4%9C%E8%A8%8E%29" class="link_page_passage" data-mtime="2025-05-07T02:36:20+00:00" title="院内フリーWi-Fi中継器作成(仕様検討) (14d)">院内フリーWi-Fi中継器作成(仕様検討)</a></li>
+ <li><a href="http://192.168.1.12:53400/?%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84%28%E3%82%A2%E3%82%A4%E3%83%87%E3%82%A2%E3%83%A1%E3%83%A2%29" class="link_page_passage" data-mtime="2025-05-07T01:17:19+00:00" title="業務改善(アイデアメモ) (14d)">業務改善(アイデアメモ)</a></li>
+ <li><a href="http://192.168.1.12:53400/" class="link_page_passage" data-mtime="2025-05-07T01:08:24+00:00" title="FrontPage (14d)">FrontPage</a></li>
+ <li><a href="http://192.168.1.12:53400/?%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84%28%E5%AE%9F%E8%A1%8C%E4%B8%AD%29" class="link_page_passage" data-mtime="2025-05-07T01:07:20+00:00" title="業務改善(実行中) (14d)">業務改善(実行中)</a></li>
+</ul>
+<strong>2025-05-01</strong>
+<ul class="recent_list">
+ <li><a href="http://192.168.1.12:53400/?RaspberryPi%E3%82%92WiFi%E4%B8%AD%E7%B6%99%E5%99%A8%E3%81%A8%E3%81%97%E3%81%A6%E4%BD%BF%E3%81%86" class="link_page_passage" data-mtime="2025-04-30T23:32:32+00:00" title="RaspberryPiをWiFi中継器として使う (20d)">RaspberryPiをWiFi中継器として使う</a></li>
+</ul>
+<strong>2025-04-24</strong>
+<ul class="recent_list">
+ <li><a href="http://192.168.1.12:53400/?AutoTicketLinkName" class="link_page_passage" data-mtime="2025-04-24T05:05:32+00:00" title="AutoTicketLinkName (27d)">AutoTicketLinkName</a></li>
+</ul>
+<strong>2022-03-27</strong>
+<ul class="recent_list">
+ <li><a href="http://192.168.1.12:53400/?PukiWiki" class="link_page_passage" data-mtime="2022-03-26T16:49:30+00:00" title="PukiWiki (1151d)">PukiWiki</a></li>
+ <li><a href="http://192.168.1.12:53400/?Help" class="link_page_passage" data-mtime="2022-03-26T16:49:30+00:00" title="Help (1151d)">Help</a></li>
+ <li><a href="http://192.168.1.12:53400/?WikiName" class="link_page_passage" data-mtime="2022-03-26T16:49:30+00:00" title="WikiName (1151d)">WikiName</a></li>
+ <li><a href="http://192.168.1.12:53400/?YukiWiki" class="link_page_passage" data-mtime="2022-03-26T16:49:30+00:00" title="YukiWiki (1151d)">YukiWiki</a></li>
+ <li><a href="http://192.168.1.12:53400/?PukiWiki/1.4" class="link_page_passage" data-mtime="2022-03-26T16:49:30+00:00" title="PukiWiki/1.4 (1151d)">PukiWiki/1.4</a></li>
+ <li><a href="http://192.168.1.12:53400/?SandBox" class="link_page_passage" data-mtime="2022-03-26T16:49:30+00:00" title="SandBox (1151d)">SandBox</a></li>
+ <li><a href="http://192.168.1.12:53400/?PukiWiki/1.4/Manual/Plugin/S-U" class="link_page_passage" data-mtime="2022-03-26T16:49:30+00:00" title="PukiWiki/1.4/Manual/Plugin/S-U (1151d)">PukiWiki/1.4/Manual/Plugin/S-U</a></li>
+ <li><a href="http://192.168.1.12:53400/?PukiWiki/1.4/Manual/Plugin/A-D" class="link_page_passage" data-mtime="2022-03-26T16:49:30+00:00" title="PukiWiki/1.4/Manual/Plugin/A-D (1151d)">PukiWiki/1.4/Manual/Plugin/A-D</a></li>
+ <li><a href="http://192.168.1.12:53400/?FormattingRules" class="link_page_passage" data-mtime="2022-03-26T16:49:30+00:00" title="FormattingRules (1151d)">FormattingRules</a></li>
+ <li><a href="http://192.168.1.12:53400/?MenuBar" class="link_page_passage" data-mtime="2022-03-26T16:49:30+00:00" title="MenuBar (1151d)">MenuBar</a></li>
+ <li><a href="http://192.168.1.12:53400/?PukiWiki/1.4/Manual/Plugin/L-N" class="link_page_passage" data-mtime="2022-03-26T16:49:30+00:00" title="PukiWiki/1.4/Manual/Plugin/L-N (1151d)">PukiWiki/1.4/Manual/Plugin/L-N</a></li>
+ <li><a href="http://192.168.1.12:53400/?InterWiki" class="link_page_passage" data-mtime="2022-03-26T16:49:30+00:00" title="InterWiki (1151d)">InterWiki</a></li>
+ <li><a href="http://192.168.1.12:53400/?PukiWiki/1.4/Manual/Plugin" class="link_page_passage" data-mtime="2022-03-26T16:49:30+00:00" title="PukiWiki/1.4/Manual/Plugin (1151d)">PukiWiki/1.4/Manual/Plugin</a></li>
+</ul>
+</div>
+</div>
+</div>
+
+<div id="note"><hr class="note_hr"><a id="notefoot_1" href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#notetext_1" class="note_super">*1</a>
+<span class="small">ARM系CPU用のバイナリが提供されていないため</span><br>
+<a id="notefoot_2" href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90#notetext_2" class="note_super">*2</a>
+<span class="small">仮想環境をアクティベートした状態で実行すること</span><br></div>
+
+<div id="attach">
+<hr class="full_hr">添付ファイル: <a href="http://192.168.1.12:53400/?plugin=attach&amp;pcmd=open&amp;file=RaspberryPi4B_pin2.png&amp;refer=%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90" title="2025/05/16 14:00:24 244.5KB"><img src="./院内フリーWi-Fi中継器作成 - PukiWiki_files/file.png" width="20" height="20" alt="file" style="border-width:0">RaspberryPi4B_pin2.png</a>
+<span class="small">[<a href="http://192.168.1.12:53400/?plugin=attach&amp;pcmd=info&amp;file=RaspberryPi4B_pin2.png&amp;refer=%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90" title="添付ファイルの情報">詳細</a>]</span>
+ <a href="http://192.168.1.12:53400/?plugin=attach&amp;pcmd=open&amp;file=RaspberryPi4B_pin1.png&amp;refer=%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90" title="2025/05/16 13:59:57 48.5KB"><img src="./院内フリーWi-Fi中継器作成 - PukiWiki_files/file.png" width="20" height="20" alt="file" style="border-width:0">RaspberryPi4B_pin1.png</a>
+<span class="small">[<a href="http://192.168.1.12:53400/?plugin=attach&amp;pcmd=info&amp;file=RaspberryPi4B_pin1.png&amp;refer=%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90" title="添付ファイルの情報">詳細</a>]</span>
+ 
+</div>
+
+<hr class="full_hr">
+<!-- Toolbar -->
+<div id="toolbar">
+ <a href="http://192.168.1.12:53400/"><img src="./院内フリーWi-Fi中継器作成 - PukiWiki_files/top.png" width="20" height="20" alt="トップ" title="トップ"></a>
+ &nbsp;
+ 	<a href="http://192.168.1.12:53400/?cmd=edit&amp;page=%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90"><img src="./院内フリーWi-Fi中継器作成 - PukiWiki_files/edit.png" width="20" height="20" alt="編集" title="編集"></a>			<a href="http://192.168.1.12:53400/?cmd=freeze&amp;page=%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90"><img src="./院内フリーWi-Fi中継器作成 - PukiWiki_files/freeze.png" width="20" height="20" alt="凍結" title="凍結"></a>	  <a href="http://192.168.1.12:53400/?cmd=diff&amp;page=%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90"><img src="./院内フリーWi-Fi中継器作成 - PukiWiki_files/diff.png" width="20" height="20" alt="差分" title="差分"></a>	<a href="http://192.168.1.12:53400/?cmd=backup&amp;page=%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90"><img src="./院内フリーWi-Fi中継器作成 - PukiWiki_files/backup.png" width="20" height="20" alt="履歴" title="履歴"></a>			<a href="http://192.168.1.12:53400/?plugin=attach&amp;pcmd=upload&amp;page=%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90"><img src="./院内フリーWi-Fi中継器作成 - PukiWiki_files/file.png" width="20" height="20" alt="添付" title="添付"></a>		<a href="http://192.168.1.12:53400/?plugin=template&amp;refer=%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90"><img src="./院内フリーWi-Fi中継器作成 - PukiWiki_files/copy.png" width="20" height="20" alt="複製" title="複製"></a>	<a href="http://192.168.1.12:53400/?plugin=rename&amp;refer=%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90"><img src="./院内フリーWi-Fi中継器作成 - PukiWiki_files/rename.png" width="20" height="20" alt="名前変更" title="名前変更"></a> <a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90"><img src="./院内フリーWi-Fi中継器作成 - PukiWiki_files/reload.png" width="20" height="20" alt="リロード" title="リロード"></a> &nbsp;
+	<a href="http://192.168.1.12:53400/?plugin=newpage&amp;refer=%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90"><img src="./院内フリーWi-Fi中継器作成 - PukiWiki_files/new.png" width="20" height="20" alt="新規" title="新規"></a> <a href="http://192.168.1.12:53400/?cmd=list"><img src="./院内フリーWi-Fi中継器作成 - PukiWiki_files/list.png" width="20" height="20" alt="一覧" title="一覧"></a> <a href="http://192.168.1.12:53400/?cmd=search"><img src="./院内フリーWi-Fi中継器作成 - PukiWiki_files/search.png" width="20" height="20" alt="検索" title="検索"></a> <a href="http://192.168.1.12:53400/?RecentChanges"><img src="./院内フリーWi-Fi中継器作成 - PukiWiki_files/recentchanges.png" width="20" height="20" alt="最終更新" title="最終更新"></a> &nbsp; <a href="http://192.168.1.12:53400/?Help"><img src="./院内フリーWi-Fi中継器作成 - PukiWiki_files/help.png" width="20" height="20" alt="ヘルプ" title="ヘルプ"></a> &nbsp; <a href="http://192.168.1.12:53400/?cmd=rss&amp;ver=1.0"><img src="./院内フリーWi-Fi中継器作成 - PukiWiki_files/rss.png" width="36" height="14" alt="最終更新のRSS" title="最終更新のRSS"></a></div>
+
+<div id="lastmodified">Last-modified: 2025-05-20 (火) 09:56:30<span class="page_passage" data-mtime="2025-05-20T00:56:30+00:00"> (1d)</span></div>
+
+<div id="related">Link: <a href="http://192.168.1.12:53400/?%E9%99%A2%E5%86%85%E3%83%95%E3%83%AA%E3%83%BCWi-Fi%E4%B8%AD%E7%B6%99%E5%99%A8%E4%BD%9C%E6%88%90%28%E4%BB%95%E6%A7%98%E6%A4%9C%E8%A8%8E%29">院内フリーWi-Fi中継器作成(仕様検討)</a><span class="page_passage" data-mtime="2025-05-07T02:36:20+00:00"> (14d)</span>
+ <a href="http://192.168.1.12:53400/">FrontPage</a><span class="page_passage" data-mtime="2025-05-07T01:08:24+00:00"> (14d)</span>
+ <a href="http://192.168.1.12:53400/?%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84%28%E5%AE%9F%E8%A1%8C%E4%B8%AD%29">業務改善(実行中)</a><span class="page_passage" data-mtime="2025-05-07T01:07:20+00:00"> (14d)</span></div>
+
+<div id="footer">
+ Site admin: <a href="http://pukiwiki.example.com/">anonymous</a>
+ <p>
+ <strong>PukiWiki 1.5.4</strong> © 2001-2022 <a href="https://pukiwiki.osdn.jp/">PukiWiki Development Team</a>.
+ Powered by PHP 8.1.25. HTML convert time: 0.020 sec.
+ </p>
+</div>
+
+
+</body></html>

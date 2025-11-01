@@ -1,0 +1,22 @@
+[Unit]
+Description=Guest2-Repeater Wi-Fi Repeater for Raspbian
+After=network.target network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=%i
+Group=%i
+WorkingDirectory=%h/FREE_Wi-Fi中継器コピー
+Environment="DISPLAY=:0"
+Environment="XAUTHORITY=/home/%i/.Xauthority"
+ExecStartPre=/bin/sleep 10
+ExecStart=/bin/bash %h/FREE_Wi-Fi中継器コピー/start.sh
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=graphical.target
+
