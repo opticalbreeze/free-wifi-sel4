@@ -15,6 +15,11 @@ ENABLE_TRACEMALLOC_LOG = False   # メモリ割当量を出力する場合はTru
 ENABLE_STDOUT_LOG = False        # ログを標準出力に表示する場合はTrue
 MAX_LINES_LOG = 1000             # ログ表示行数最大値
 
+# エラーアラート設定
+ERROR_ALERT_ENABLED = True       # エラーアラート機能を有効にする場合はTrue
+ERROR_ALERT_THRESHOLD = 10       # アラートを出すエラー数の閾値（直近のログから）
+ERROR_ALERT_CHECK_INTERVAL = 60  # エラー数チェック間隔（秒）
+
 # タイマー設定（秒）
 INTERVAL_ALIVE = 5 * 60          # インターネット接続確認周期
 INTERVAL_TRACEMALLOC = 30 * 60   # メモリ使用量表示周期

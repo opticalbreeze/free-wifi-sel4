@@ -63,6 +63,9 @@ class Application(tk.Frame):
         self.INTERVAL_ALIVE = config.INTERVAL_ALIVE               # 接続確認周期（秒）
         self.INTERVAL_TRACEMALLOC = config.INTERVAL_TRACEMALLOC   # メモリ表示周期
         self.INTERVAL_WEBDRIVER = config.INTERVAL_WEBDRIVER       # WebDriver更新周期
+        self.ERROR_ALERT_ENABLED = config.ERROR_ALERT_ENABLED     # エラーアラート機能の有効/無効
+        self.ERROR_ALERT_THRESHOLD = config.ERROR_ALERT_THRESHOLD # エラーアラートの閾値
+        self.ERROR_ALERT_CHECK_INTERVAL = config.ERROR_ALERT_CHECK_INTERVAL # エラー数チェック間隔
         self.TEST_PAGE_URL = config.TEST_PAGE_URL                 # テストページのURL
         self.TEST_PAGE_CURRENT_URL = config.TEST_PAGE_CURRENT_URL # 認証後のURL
         
@@ -79,6 +82,10 @@ class Application(tk.Frame):
         self.is_reconnecting = False         # 再接続処理中フラグ
         self.is_dialog = False              # ダイアログ表示中フラグ
         self.cnt_auto_recconet_error = 0    # 自動再接続のエラー回数（最大3回）
+        self.error_log_count = 0            # エラーログのカウント
+        self.error_logs = []                # エラーログの履歴（タイムスタンプ付き）
+        self.time_last_error_check = 0      # 最後にエラー数チェックした時刻
+        self.error_alert_shown = False      # アラート表示済みフラグ
         
         # === メモリ使用量の追跡を開始（デバッグ用）===
         if self.ENABLE_TRACEMALLOC_LOG:
@@ -114,7 +121,7 @@ class Application(tk.Frame):
         try:
             # Chromeブラウザの自動操作用ドライバーを起動
             self.web_driver = webdriver.Chrome(
-                service=ChromeService(self.PATH_WEBDRIVER),  # chromedriverのパス
+                service=ChromeService(executable_path=self.PATH_WEBDRIVER),  # chromedriverのパス
                 options=self.get_driver_options())           # 動作オプション
             self.logging("Webドライバー準備完了")
             self.time_last_webdriver = time.time()  # 更新時刻を記録
@@ -235,6 +242,9 @@ class Application(tk.Frame):
         
         if self.INTERVAL_ALIVE < (time.time() - self.time_last_alive):
             self.cnt_auto_recconet_error = 0
+            # 接続が成功したらエラーアラートフラグをリセット
+            if self.is_alive:
+                self.error_alert_shown = False
             self.update_label_alive()
             return
         
@@ -362,12 +372,52 @@ class Application(tk.Frame):
         txt = "[DEBUG] " + msg
         self.logging(txt)
 
+    def _is_error_message(self, msg):
+        """エラーメッセージかどうかを判定"""
+        error_keywords = ["エラー", "失敗", "Error", "error", "失敗しました", "できません", "見つかりません", "Error (returncode="]
+        msg_lower = msg.lower()
+        return any(keyword in msg for keyword in error_keywords)
+    
+    def _check_error_threshold(self):
+        """エラー数の閾値をチェックしてアラートを表示"""
+        if not self.ERROR_ALERT_ENABLED:
+            return
+        
+        current_time = time.time()
+        # チェック間隔を超えていない場合はスキップ
+        if current_time - self.time_last_error_check < self.ERROR_ALERT_CHECK_INTERVAL:
+            return
+        
+        self.time_last_error_check = current_time
+        
+        # 最近のエラーログ数をカウント（直近5分間）
+        recent_errors = [log_time for log_time in self.error_logs 
+                        if current_time - log_time < 300]  # 5分間
+        
+        if len(recent_errors) >= self.ERROR_ALERT_THRESHOLD and not self.error_alert_shown:
+            self.error_alert_shown = True
+            error_msg = f"警告: エラーログが{len(recent_errors)}件検出されました（閾値: {self.ERROR_ALERT_THRESHOLD}件）\nシステムの状態を確認してください。"
+            self.logging(error_msg)
+            if not self.is_dialog:
+                messagebox.showwarning("エラーアラート", error_msg)
+    
     def logging(self, msg):
         """ログ出力"""
         txt = lib_utils.get_datetime_text() + " " + msg
+        
+        # エラーメッセージの検出とカウント
+        if self._is_error_message(msg):
+            self.error_log_count += 1
+            self.error_logs.append(time.time())
+            # 古いエラーログを削除（1時間以上前のもの）
+            current_time = time.time()
+            self.error_logs = [log_time for log_time in self.error_logs 
+                             if current_time - log_time < 3600]
+        
         if self.ENABLE_STDOUT_LOG:
             print(txt)
             return
+        
         txt += "\n"
         self.textbox_logging["state"] = "normal"
         self.textbox_logging.insert(1.0, txt)
@@ -378,6 +428,10 @@ class Application(tk.Frame):
             delcnt -= 1
         self.textbox_logging["state"] = "disable"
         self.textbox_logging.update()
+        
+        # エラー数の閾値チェック
+        self._check_error_threshold()
+        
         if self.is_dialog:
             return
         self.textbox_logging.focus_set()
@@ -422,7 +476,7 @@ class Application(tk.Frame):
         gc.collect()
         time.sleep(1)
         self.web_driver = webdriver.Chrome(
-            service=ChromeService(self.PATH_WEBDRIVER), 
+            service=ChromeService(executable_path=self.PATH_WEBDRIVER), 
             options=self.get_driver_options())
         self.logging("Webドライバー更新完了")
         self.time_last_webdriver = time.time()

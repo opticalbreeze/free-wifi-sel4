@@ -17,7 +17,10 @@ fi
 # 現在のユーザーとホームディレクトリを取得
 CURRENT_USER=$(whoami)
 HOME_DIR=$(eval echo ~$CURRENT_USER)
-PROJECT_DIR="$HOME_DIR/FREE_Wi-Fi中継器コピー"
+
+# プロジェクトディレクトリを自動検出（スクリプトが存在するディレクトリ）
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+PROJECT_DIR="$SCRIPT_DIR"
 
 # プロジェクトディレクトリの存在確認
 if [ ! -d "$PROJECT_DIR" ]; then
